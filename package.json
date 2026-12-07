@@ -23,6 +23,6 @@
     "dora": "node scripts/dora.mjs"
   },
   "devDependencies": {
-    "html-validate": "^11.21.1"
+    "html-validate": "^11.25.0"
   }
 }
